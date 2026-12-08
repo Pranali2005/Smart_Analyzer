@@ -1,4 +1,4 @@
-# Corporate Data Analyzer (Report + Chart + Export) Using Python
+# Corporate Data Analyzer 
 
 ## Project Overview
 A desktop GUI application developed using Python and Tkinter to analyze CSV and Excel data. Users can build group-wise summary reports, preview them as tables and charts, and export the results without writing any code.
