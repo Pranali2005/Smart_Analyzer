@@ -31,13 +31,9 @@ A desktop GUI application developed using Python and Tkinter to analyze CSV and 
 
 ## Installation
 
-Install the required libraries:
+Install the required libraries: pip install pandas openpyxl matplotlib
 
-pip install pandas openpyxl matplotlib
-
-To read old .xls files, also install:
-
-pip install xlrd
+To read old .xls files, also install: pip install xlrd
 
 Note: Tkinter comes built-in with Python.
 
